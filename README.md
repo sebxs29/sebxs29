@@ -2,14 +2,15 @@
 
 ### Software Development Student | Full-Stack Developer
 
-I'm a Software Development student passionate about building web applications and exploring software engineering. I enjoy learning new technologies, solving problems, and turning ideas into practical solutions.
+I'm a Software Development student from Quito, Ecuador 🇪🇨, passionate about building web applications, exploring software engineering, and discovering new technologies. I enjoy solving problems, learning continuously, and turning ideas into practical solutions.
 
 ---
 
 ### About Me
 
-- 🎓 Software Development student.
+- 🎓 Software Development student based in Quito, Ecuador.
 - 💻 Interested in Full-Stack Development and Software Engineering.
+- 🤖 Interested in Artificial Intelligence and AI-powered software development.
 - 🌱 Currently improving my skills in Java, Spring Boot, React, and backend development.
 - 🚀 Focused on building practical projects and continuously learning.
 - 🤝 Open to internships and opportunities to collaborate on software projects.
@@ -41,6 +42,15 @@ I'm a Software Development student passionate about building web applications an
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
+
+### Areas of Interest
+
+- Artificial Intelligence (AI)
+- AI-assisted Software Development
+- Full-Stack Development
+- Software Engineering
 
 ---
 
